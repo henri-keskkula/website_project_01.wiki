@@ -1,4 +1,7 @@
-Javascript kood on selleks, et luua hamburgeri menüü, mobiili vaates, kui veebileht skaleeritakse suurusele 991px, menüü aktiveerub, skripti teine osa on on navigeerimisriba aktiivne link. Lisaks, et menüü oleks kerimise ajal kleepuv, liigub kerimisel kaasa. Ja pärast lingile vajutamist menüü kaob ja menüü saab kinni ja lahti võtta. 
+Javascript kood on selleks, et luua hamburgeri menüü, mobiili vaates, kui veebileht skaleeritakse suurusele 991px, menüü aktiveerub, skripti teine osa on on navigeerimisriba aktiivne link. Lisaks, et menüü oleks kerimise ajal kleepuv, liigub kerimisel kaasa. Ja pärast lingile vajutamist menüü kaob ja menüü saab kinni ja lahti võtta.
+
+***
+
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 <script>
