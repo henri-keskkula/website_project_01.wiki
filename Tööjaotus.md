@@ -1,0 +1,1 @@
+Tööjaotus oli selline, et koos tegime avalehe ja peale seda sai iga tiimiliige enda vastutuseks ühe lehe loomise. Henri tegi õpimotti, Rando tegi õpisaidid ja Uku tegi vaba ajaga seotud lehe.
