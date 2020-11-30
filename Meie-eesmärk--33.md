@@ -1,0 +1,1 @@
+Eesmärk on luua veebileht tudengile kus ta saab ligi lihtsalt ja mugavalt kõikidele vajalikudele veebisaitidele(Näiteks: õpimott(promodor, kiiresti kirjutamine jne), õpi saidid(Moodle, ÕIS jne), vabaaeg(sport, sotsiaalmeedia, uudised jne))
