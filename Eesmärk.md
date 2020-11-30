@@ -1,0 +1,1 @@
+Lehe eesmärk on anda tudengile kerge ligipääs teistele vajalikele veebilehtedele. Et tudeng saaks lihtsalt ja mugavalt ühest kohast navigeerida õpimotti, õpisaitide ja vaba aja teemalistele veebilehtedele.
